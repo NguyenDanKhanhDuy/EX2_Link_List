@@ -456,4 +456,5 @@ void clear(LinkedList *list)
 void Line()
 {
     printf("============================================================================\n");
+    printf("Hello world 2");
 }
